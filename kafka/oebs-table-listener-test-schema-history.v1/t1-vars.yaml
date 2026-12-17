@@ -1,0 +1,10 @@
+pool: nav-dev
+name: oebs-t1-table-listener-test-schema-history
+config:
+  cleanupPolicy: delete
+  minimumInSyncReplicas: 1
+  partitions: 1
+  replication: 2
+  retentionBytes: -1
+  retentionHours: 10
+app_name_oebs: oebs-t1-table-listener-test
